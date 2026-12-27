@@ -1,0 +1,36 @@
+{
+    "author": "Zeev",
+    "dependencies": {},
+    "keywords": [
+        "pebble-app"
+    ],
+    "name": "turning-discs",
+    "pebble": {
+        "capabilities": [
+            "health"
+        ],
+        "displayName": "Turning Discs",
+        "enableMultiJS": true,
+        "messageKeys": [],
+        "projectType": "native",
+        "resources": {
+            "media": [
+            {
+            "type": "font",
+            "name": "FONT_QUICKSAND_16",
+            "file": "fonts/Quicksand-Regular.ttf",
+            "characterRegex": "[0-9a-zA-Z :.%']"
+            }
+            ]
+        },
+        "sdkVersion": "3",
+        "targetPlatforms": [
+            "gabbro"
+        ],
+        "uuid": "2ee1ecb1-158a-4a53-b13a-a485a44e26ba",
+        "watchapp": {
+            "watchface": true
+        }
+    },
+    "version": "1.0.0"
+}
